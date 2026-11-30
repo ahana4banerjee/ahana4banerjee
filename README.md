@@ -12,7 +12,7 @@
 
 ## About Me
 
-- 🎓 Integrated B.Tech + M.Tech in Electronics & Communication Engineering at JNTUH, Hyderabad.
+- 🎓 4th year Integrated B.Tech + M.Tech student in Electronics & Communication Engineering at JNTUH, Hyderabad.
 - 💻 Hands-on experience in **Full-Stack Development, AI/ML, and IoT & Embedded Systems**.
 - 🧠 Interested in intelligent systems, applied research, and emerging technologies.
 - ⚡ Exploring **Semiconductor Technology, CMOS Design, and Device Physics**.
@@ -74,23 +74,30 @@
 ## Featured Projects
 
 🔹 **[Metro Train Delay Prediction System](https://github.com/ahana4banerjee/metro-delay-prediction)**  
-ML-based metro delay prediction using GTFS data, delay simulation, and operational analytics.
+
+A research project funded by L&T Hyderabad Metro, focused on predicting metro train delays using machine learning. Combines GTFS schedule data, realistic delay simulation, predictive modeling, and operational analytics to explore data-driven approaches to urban transit reliability.
 
 🔹 **[Intelligent Wireless Sensor Network](https://github.com/ahana4banerjee/Wireless-Sensor-Network)**  
-MQTT-based IoT platform with ESP32 nodes, FastAPI, React dashboard, anomaly detection, and predictive analytics.
+
+A three-phase implementation of an intelligent WSN platform, progressing from software-based simulation to virtual ESP32 nodes and cloud deployment. Features MQTT-based telemetry, FastAPI backend, React-based NOC dashboard, PostgreSQL, anomaly detection, predictive analytics, and real-time network health monitoring.
 
 🔹 **[AI Disaster Orchestrator](https://github.com/ahana4banerjee/ai-disaster-orchastrator)**  
-AI-powered disaster intelligence and decision support platform for severity prediction, damage estimation, and resource allocation.
 
-🔹 **[EV ADAS Dashboard](https://github.com/ahana4banerjee/ev-adas-dashboard)**  
-Intelligent automotive monitoring and visualization dashboard developed during an Emertxe internship.
+An AI-powered disaster intelligence and decision support platform designed to predict disaster severity, estimate potential damage, and recommend resource allocation. Integrates machine learning models, multi-target prediction, and an interactive dashboard to support data-driven disaster response.
+
+🔹 **[EV ADAS Dashboard](https://github.com/ahana4banerjee/ev_adas_dashboard)**
+
+Developed during an EMERTXE Internship, focusing on an intelligent dashboard for Electric Vehicle Advanced Driver Assistance Systems. Explored automotive data visualization, monitoring interfaces, and software development for connected automotive applications.
 
 ---
 
 ## Currently Working On
 
-- 🔌 **[Universal Sensor Operating System (USOS)](https://github.com/ahana4banerjee/usos)** — Lightweight embedded middleware for plug-and-play sensor integration, health monitoring, and self-recovery.
-- ⚡ **[CMOS Ring Oscillator Optimization](https://github.com/ahana4banerjee/ring-oscillator)** — Automated transistor sizing optimization using Python, LTSpice, and Bayesian Optimization.
+- 🔌 **[Universal Sensor Operating System (USOS)](https://github.com/ahana4banerjee/usos)**
+ My 4th-year B.Tech major project: a lightweight embedded middleware framework for plug-and-play sensor integration. Focuses on standardized sensor interfaces, health monitoring, fault recovery, adaptive sampling, and telemetry using FreeRTOS.
+ 
+- ⚡ **[CMOS Ring Oscillator Optimization](https://github.com/ahana4banerjee/ring-oscillator)**
+A proposed research project exploring automated transistor sizing optimization for a 5-stage CMOS ring oscillator. Uses Python, LTSpice, and Bayesian Optimization to optimize frequency, power consumption, and delay while evaluating simulation efficiency against random search.
 
 ---
 
